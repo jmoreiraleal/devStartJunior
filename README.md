@@ -46,3 +46,13 @@ docs/      -> arquitetura, modelo de dados e roadmap
 - Subir armazenamento de mídia (S3/MinIO) para vídeos e materiais.
 - Habilitar fila para processamento de vídeo e thumbnails.
 - Criar testes automatizados (Feature + Unit + E2E).
+
+## Como testar em localhost
+
+Veja o guia completo em `docs/como-testar-localhost.md` com comandos para subir backend e frontend localmente e validar as portas.
+
+Teste rápido de conectividade:
+
+```bash
+bash scripts/test-localhost.sh
+```
